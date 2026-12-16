@@ -1,6 +1,6 @@
 # Machine Learning on Football Transfers
 
-Code from my master's thesis: using machine learning on player and team statistics from Europe's top five leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) to understand what drives a team's win ratio and to estimate what players are worth on the transfer market.
+This repository contains part of the code from my master's thesis, with a few modifications for readability. The thesis document is not published here. My code is using machine learning on player and team statistics from Europe's top five leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) to understand what drives a team's win ratio and to estimate what players are worth on the transfer market.
 
 **Everything is in one notebook: [`football_transfer_analysis.ipynb`](football_transfer_analysis.ipynb).**
 
