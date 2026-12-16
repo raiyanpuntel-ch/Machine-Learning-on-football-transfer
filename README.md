@@ -42,4 +42,4 @@ All data is in the [`data/`](data/) folder:
 
 ## Author
 
-Raiyan Puntel, Master's thesis
+Raiyan Puntel
